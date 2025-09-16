@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= post.title %></title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <p><a href="/">← Back to all posts</a></p>
+  <h1><%= post.title %></h1>
+  <p>by <strong><%= post.author %></strong> — <%= new Date(post.createdAt).toLocaleString() %></p>
+  <hr>
+  <p><%= post.body %></p>
+  <p><a href="/posts/<%= post.id %>/edit">✏️ Edit Post</a></p>
+</body>
+</html>
